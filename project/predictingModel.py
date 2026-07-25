@@ -7,7 +7,7 @@ from sklearn.metrics import accuracy_score
 from sklearn.preprocessing import StandardScaler
 import joblib
 
-df = pd.read_csv("diabetes_dataset.csv")
+df = pd.read_csv("project/diabetes_dataset.csv")
 print(df.head())
 
 #Separate Features and Target
