@@ -37,7 +37,7 @@ user_age = int(st.number_input("Enter you age: ",min_value=1, max_value=70,value
 user_gender = st.radio("select your gender : ",("Female","male","other"))
 if user_gender == "Female":
     Pregnancies = st.number_input("Enter Pregnancies ", min_value=0, max_value=20, value=1,step=1)
-else:
+elif user_gender == 'male' or user_gender == 'other':
             Pregnancies = "0"
 user_BMI = st.radio("Choose correct one: ",['I know my BMI',"I don't know my BMI"])
 if user_BMI == "I don't know my BMI":
