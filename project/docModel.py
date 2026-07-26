@@ -66,7 +66,6 @@ user_MedicationUse = st.number_input("MedicationUse:",min_value=0,max_value=2,va
 #Load the Predict Model in Streamlit
 from predictingModel import model
 import joblib
-if user_gende
 model = joblib.load("diabetes_model.pkl")
 prediction = model.predict([[
     int(user_age),
