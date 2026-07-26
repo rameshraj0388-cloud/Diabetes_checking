@@ -37,7 +37,8 @@ user_age = int(st.number_input("Enter you age: ",min_value=1, max_value=70,value
 user_gender = st.radio("select your gender : ",("Female","male","other"))
 if user_gender == "Female":
     Pregnancies = st.number_input("Enter Pregnancies ", min_value=0, max_value=20, value=1,step=1)
-
+else:
+            Pregnancies = "0"
 user_BMI = st.radio("Choose correct one: ",['I know my BMI',"I don't know my BMI"])
 if user_BMI == "I don't know my BMI":
     st.markdown("""<h5> Enter Your AGE and HEIGHT To calculate BMI </h5>""", unsafe_allow_html=True)
@@ -65,6 +66,7 @@ user_MedicationUse = st.number_input("MedicationUse:",min_value=0,max_value=2,va
 #Load the Predict Model in Streamlit
 from predictingModel import model
 import joblib
+if user_gende
 model = joblib.load("diabetes_model.pkl")
 prediction = model.predict([[
     int(user_age),
